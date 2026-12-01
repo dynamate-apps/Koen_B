@@ -1,0 +1,254 @@
+{
+    "name": "IgnoredRuleSet",
+    "rules": [
+        {
+            "id": "LC0013",
+            "description": "NotBlank",
+            "justification": "Setuppages",
+            "action": "None"
+        },
+        {
+            "id": "LC0023",
+            "description": "Brick/Dropdown",
+            "justification": "Brick/dropdown not needed?",
+            "action": "None"
+        },
+        {
+            "id": "LC0010",
+            "description": "Complex Functions",
+            "justification": "Long case statements",
+            "action": "None"
+        },
+        {
+            "id": "LC0048",
+            "description": "Errorinfo",
+            "justification": "Errorinfo",
+            "action": "None"
+        },
+        {
+            "id": "LC0047",
+            "description": "Tok locked label",
+            "justification": "Tok locked Label",
+            "action": "None"
+        },
+        {
+            "id": "LC0045",
+            "description": "zero enum",
+            "justification": "Legacy code",
+            "action": "None"
+        },
+        {
+            "id": "LC0055",
+            "description": "Tok suffix",
+            "justification": "no ugly suffixes",
+            "action": "None"
+        },
+        {
+            "id": "LC0035",
+            "description": "AllowInCustomizations",
+            "justification": "why why why, can somebody tell me why?",
+            "action": "None"
+        },
+        {
+            "id": "LC0043",
+            "description": "SecretText",
+            "justification": "todo, I got 99 problems but secrettext ain't one",
+            "action": "None"
+        },
+        {
+            "id": "LC0068",
+            "description": "Missing Permissions",
+            "justification": "not needed",
+            "action": "None"
+        },
+        {
+            "id": "LC0010",
+            "description": "Cyclomatic Complexity threshold exceeded",
+            "justification": "Legacy code with high complexity that would require significant refactoring effort. Suppressed to avoid introducing regressions.",
+            "action": "None"
+        },
+        {
+            "id": "LC0092",
+            "description": "Description for LC0092",
+            "justification": "Justification for LC0092",
+            "action": "None"
+        },
+        {
+            "id": "FC0004",
+            "description": "Description for FC0004",
+            "justification": "Justification for FC0004",
+            "action": "None"
+        },
+        {
+            "id": "LC0093",
+            "description": "Description for LC0093",
+            "justification": "Justification for LC0093",
+            "action": "None"
+        },
+        {
+            "id": "LC0094",
+            "description": "Description for LC0094",
+            "justification": "Justification for LC0094",
+            "action": "None"
+        },
+        {
+            "id": "LC0089",
+            "description": "Description for LC0089",
+            "justification": "Justification for LC0089",
+            "action": "None"
+        },
+        {
+            "id": "LC0088",
+            "description": "Description for LC0088",
+            "justification": "Justification for LC0088",
+            "action": "None"
+        },
+        {
+            "id": "LC0087",
+            "description": "Description for LC0087",
+            "justification": "Justification for LC0087",
+            "action": "None"
+        },
+        {
+            "id":  "FC0004",
+            "description":  "",
+            "justification":  "",
+            "action":  "None"
+        },
+        {
+            "id": "LC0095", 
+            "description": "Case",
+            "action": "None"
+        },
+        {
+            "id": "LC0095",
+            "description": "Parameter not referenced",
+            "justification": "Parameters required by event subscriber or interface signatures cannot be removed even when unused within the implementation.",
+            "action": "None"
+        },
+        {
+            "id": "LC0069",
+            "description": "Empty Statement",
+            "justification": "Error in Lintercop",
+            "action": "None"
+        },
+        {
+            "id": "LC0071",
+            "description": "IsHandled to false",
+            "justification": "-",
+            "action": "None"
+        },
+        {
+            "id": "LC0084",
+            "description": "Return value not used",
+            "justification": "-",
+            "action": "None"
+        },
+        {
+            "id": "LC0063",
+            "justification": "Consider naming field with a more descriptive name",
+            "action": "None"
+        },
+        {
+            "id": "LC0062",
+            "justification": "Mandatory field is missing on API page.",
+            "action": "None"
+        },
+        {
+            "id": "PTE0026",
+            "justification": "Table fields should use the AllowInCustomizations property'",
+            "action": "None"
+        },
+        {
+            "id": "LC0090",
+            "justification": "Show Cognitive Complexity diagnostics for methods above threshold'",
+            "action": "None"
+        },
+        {
+            "id": "LC0005",
+            "justification": "Wrong casing detected",
+            "action": "None"
+        },
+        {
+            "id": "LC0008",
+            "justification": "Suppress maintainability index diagnostics.",
+            "action": "None"
+        },
+        {
+            "id": "LC0091",
+            "justification": "Caption is missing a translation in languages: nl-BE",
+            "action": "None"
+        },
+        {
+            "id": "LC0098",
+            "justification": "Existing event subscriber procedure names are intentionally descriptive.",
+            "action": "None"
+        },
+        {
+            "id": "LC0099",
+            "justification": "Event subscriber parameter is not referenced",
+            "action": "None"
+        },
+        {
+            "id": "LC0040",
+            "description": "Explicitly set RunTrigger",
+            "justification": "RunTrigger setting is intentionally omitted or uses default behavior in existing code.",
+            "action": "None"
+        },
+        {
+            "id": "AL0424",
+            "justification": "Warning about multilanguage syntax",
+            "action": "Hidden"
+        },
+        {
+            "id": "AW0017",
+            "justification": "MaskType is not supported inside repeater controls.",
+            "action": "None"
+        },
+        {
+            "id": "AA0248",
+            "action": "None"
+        },
+        {
+            "id": "AA0074",
+            "action": "None"
+        },
+        {
+            "id": "AA0218",
+            "action": "None"
+        },
+        {
+            "id": "AA0215",
+            "action": "None"
+        },
+        {
+            "id": "AS0051",
+            "action": "None"
+        },
+        {
+            "id": "AA0470",
+            "action": "None"
+        },
+        {
+            "id": "AA0021",
+            "action": "None"
+        },
+        {
+            "id": "AS0092",
+            "action": "None"
+        },
+        {
+            "id": "AA0205",
+            "action": "None"
+        },
+        {
+            "id": "AS0084",
+            "action": "None"
+        },
+        {
+            "id": "AA0005",
+            "justification": "Only use BEGIN..END to enclose compound statements.",
+            "action": "Hidden"
+        }
+    ]
+}
